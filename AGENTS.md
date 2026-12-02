@@ -12,7 +12,7 @@ Desde `pipelinek-home/`:
 
 ```bash
 backlog task list --labels repo:pipelinek-acp          # trabajo de este plugin
-backlog task list --labels batch:2026-11-18            # el intake ACP completo (16 tareas)
+backlog task list --labels batch:2026-11-18            # el intake ACP completo
 backlog search "ACP" --plain
 ```
 
